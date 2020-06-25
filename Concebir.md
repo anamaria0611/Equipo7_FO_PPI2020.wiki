@@ -16,7 +16,7 @@ Usuarios
 Desarrolladores
 Clientes
 
-### Personas interesadas en el sistema:
+###  Personas interesadas en el sistema:
 Centros de adopción 
 Veterinarias
 Fundaciones caninas
@@ -24,6 +24,18 @@ Aplicaciones interactivas sobre animales
 
 ### Entidades 
 Entidades colaborativas: Quiénes nos respaldan o en un futuro inviertan en nuestro proyecto.
+
+## Evidencias encuesta
+Las siguientes imágenes son los resultados de la encuesta realizada a los usuarios.
+![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/1.jpg)
+![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/2.jpg)
+![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/3.jpg)
+![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/4.jpg)
+![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/5.jpg)
+![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/6.jpg)
+![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/7.jpg)
+![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/8.jpg)
+
 
 
 
