@@ -15,4 +15,11 @@
 5. El sistema deberá contar con manuales de usuario estructurados de una manera eficaz.
 
 ## Casos de Uso
+### Sistema
+Sistema para usuarios que quieren adquirir una mascota.
+
+1. Consultar características del animal.
+2. Adquirir información sobre servicios gratuitos para mascotas.
+3. Brindar tips sobre mascotas.
+4. Gestionar datos del cliente.
 
