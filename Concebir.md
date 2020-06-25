@@ -3,10 +3,11 @@
 [https://app## .creately.com/diagram/tYcx7Ed9AZa/view](https://app.creately.com/diagram/tYcx7Ed9AZa/view)
 
 ## Declaración del problema
-El maltrato y abandono animal  es un problema a nivel mundial el cual es causado por falta de valores, y poca sensibilización por parte de las personas al no pensar en la vida de animales indefensos, produciendo así miles de animales abandonados, maltratados, sin un hogar estable y sin poder recibir el amor que cualquier ser vivo merece.
+El abandono y maltrato animal es un acto de violencia y agresión causado por los seres humanos con falta de valores y sensibilización lo cual genera que las cifras de abandono y maltrato aumenten.
 
 ## Visión del Producto 
-Es un aplicativo web que tiene la función de informar características en donde le permitan al usuario conocer todo sobre el animal, sea perro o gato para que así este tenga la información suficiente antes de apropiarse de él. Este servicio ayudaría a prevenir la tasa de abandono y maltrato animal ya que cada persona tendría por enterado que características y necesidades conlleva tener cada uno.
+Es un aplicativo web que tiene la función de informar características en donde le permitan al usuario conocer  todo sobre el animal, sea perro o gato para que así este tenga la información suficiente antes de apropiarse de él. Este servicio ayudaría a prevenir la tasa de abandono y maltrato animal ya que cada persona tendría por enterado que características y necesidades conlleva tener cada uno.
+
 
 ## Identificación de los interesados 
 IDENTIFICACIÓN DE INTERESADOS
