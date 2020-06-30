@@ -1,4 +1,4 @@
-# MASCOUNION
+# AMASCOTA
 ## Diagrama espina de pescado 
 [https://app## .creately.com/diagram/tYcx7Ed9AZa/view](https://app.creately.com/diagram/tYcx7Ed9AZa/view)
 
