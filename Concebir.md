@@ -10,6 +10,19 @@ Es un aplicativo web que tiene la función de informar características en donde
 
 
 ## Identificación de los interesados 
+### Personas que usarán el sistema:
+-Usuarios
+-Desarrolladores
+-Clientes
+
+### Personas interesadas en el sistema:
+-Centros de adopción 
+-Veterinarias
+-Fundaciones caninas
+-Aplicaciones interactivas sobre animales 
+
+### Entidades 
+-Entidades colaborativas: Quiénes nos respaldan o en un futuro inviertan en nuestro proyecto.
 ![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/matriz.jpg)
 
 ## Evidencias encuesta
