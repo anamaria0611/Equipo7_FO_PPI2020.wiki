@@ -1,1 +1,10 @@
-Welcome to the Equipo7_FO_PPI2020 wiki!
+# Amascota
+
+## Resumnen
+hkjhñkhkjlhoiu
+
+### integrantes 
+* Valentina Betancur Torres
+* Ana María vallejo
+* Carolina Florez
+* Keitti Mailith Murillo
