@@ -1,6 +1,6 @@
 # Amascota
 
-## Resumnen
+## Resumen
 hkjhñkhkjlhoiu
 
 ### integrantes 
