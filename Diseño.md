@@ -1,4 +1,4 @@
-# MASCOUNION
+# AMASCOTA
 
 ## Requisitos Funcionales
 1. La distribución se realizará en 5 partes, en donde estas contengan: las características del animal, formulario para obtener la información del usuario, calendario de actividades y eventos, tips de consejos y cuidados y nuestra presentación como equipo.
