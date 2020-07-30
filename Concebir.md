@@ -8,7 +8,8 @@ El abandono y maltrato animal es un acto de violencia y agresión causado por lo
 ## Visión del Producto 
 Es un aplicativo web que tiene la función de informar características en donde le permitan al usuario conocer  todo sobre el animal, sea perro o gato para que así este tenga la información suficiente antes de apropiarse de él. Este servicio ayudaría a prevenir la tasa de abandono y maltrato animal ya que cada persona tendría por enterado que características y necesidades conlleva tener cada uno.
 
-
+### Cuadro de vision
+![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/VISION.png)
 
 ## Identificación de los interesados 
 ### Personas que usarán el sistema:
