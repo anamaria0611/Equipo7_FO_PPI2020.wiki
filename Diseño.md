@@ -38,4 +38,4 @@ Sistema para usuarios que quieren adquirir una mascota.
 * Tener clasificado cada raza de perro / gato para que al darle la información al usuario sea más fácil encontrar el animal adecuado.
 
 ## Mapa
-
+![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/amascot.jpg)
