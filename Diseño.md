@@ -15,6 +15,7 @@
 5. El sistema deberá contar con manuales de usuario estructurados de una manera eficaz.
 
 ## Casos de Uso
+
 ### Sistema
 Sistema para usuarios que quieren adquirir una mascota.
 
@@ -22,4 +23,17 @@ Sistema para usuarios que quieren adquirir una mascota.
 2. Adquirir información sobre servicios gratuitos para mascotas.
 3. Brindar tips sobre mascotas.
 4. Gestionar datos del cliente.
+
+## Historias de usuario
+* Como usuario quiero acceder a la información sobre perros de modo que pueda encontrar una mascota adecuada para mi.
+* Como administrador quiero acceder al calendario de modo que pueda revisar y cambiar las fechas de jornada de vacunación y esterilización para mascotas.
+* Como usuario registrado quiero informarme sobre tips para mascotas de modo que las pueda aplicar.
+* Como usuario registrado quiero informarme sobre jornadas de vacunación para mi perro /gato.
+
+## Criterios de aceptación
+* Verificar que el usuario se haya registrado correctamente en el sistema.
+* El usuario debe cumplir con todos los requisitos de registro. 
+* un usuario no debe tener la misma información de otro usuario.
+* Tener información sobre jornadas de vacunación y esterilización de la alcaldía. 
+* Tener clasificado cada raza de perro / gato para que al darle la información al usuario sea más fácil encontrar el animal adecuado.
 
