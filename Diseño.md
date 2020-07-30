@@ -37,3 +37,5 @@ Sistema para usuarios que quieren adquirir una mascota.
 * Tener información sobre jornadas de vacunación y esterilización de la alcaldía. 
 * Tener clasificado cada raza de perro / gato para que al darle la información al usuario sea más fácil encontrar el animal adecuado.
 
+## Mapa
+
