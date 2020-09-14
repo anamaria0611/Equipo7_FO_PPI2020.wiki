@@ -19,8 +19,8 @@
 ## Mapa
 ![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/amascot.jpg)
  
-##Validación
-![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/commit/0013b8ba252e4284da52b6fb07fd2e18474e9411#diff-8b6def0de024fe6dfaf30e58084779bf)
+## Validacion
+![nnanna](Imagenes doc/validacion.png)
 
 ## prototipo
 https://marvelapp.com/prototype/5bg6g8j
