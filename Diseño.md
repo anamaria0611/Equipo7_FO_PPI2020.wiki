@@ -20,7 +20,7 @@
 ![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/amascot.jpg)
  
 ## Validacion
-![nnanna](Imagenes doc/validacion.png)
+![](https://github.com/anamaria0611/Equipo7_FO_PPI2020/blob/master/Imagenes%20doc/validacion.png)
 
 ## prototipo
 https://marvelapp.com/prototype/5bg6g8j
