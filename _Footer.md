@@ -1,1 +1,1 @@
-[DESPLIEGUE PAGINA ](https://amascota.herokuapp.com/)com/
+[https://amascota.herokuapp.com/](https://amascota.herokuapp.com/)
